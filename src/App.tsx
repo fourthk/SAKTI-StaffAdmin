@@ -5,10 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import DashboardLayout from "./components/DashboardLayout";
 import Dashboard from "./pages/Dashboard";
-import ChangeManagement from "./pages/ChangeManagement";
-import ChangeManagementDetail from "./pages/ChangeManagementDetail";
-import ChangeManagementCalendar from "./pages/ChangeManagementCalendar";
-import ChangeManagementForm from "./pages/ChangeManagementForm";
+import ChangeRequestForm from "./pages/ChangeRequestForm";
 import CMDB from "./pages/CMDB";
 import CMDBCategory from "./pages/CMDBCategory";
 import CMDBDetail from "./pages/CMDBDetail";
@@ -26,10 +23,7 @@ const App = () => (
         <Routes>
           <Route element={<DashboardLayout />}>
             <Route path="/" element={<Dashboard />} />
-            <Route path="/change-management" element={<ChangeManagement />} />
-            <Route path="/change-management/detail/:id" element={<ChangeManagementDetail />} />
-            <Route path="/change-management/form/:id" element={<ChangeManagementForm />} />
-            <Route path="/change-management/calendar" element={<ChangeManagementCalendar />} />
+            <Route path="/change-request/form" element={<ChangeRequestForm />} />
             <Route path="/cmdb" element={<CMDB />} />
             <Route path="/cmdb/:category" element={<CMDBCategory />} />
             <Route path="/cmdb/detail/:id" element={<CMDBDetail />} />
